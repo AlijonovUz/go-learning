@@ -1,0 +1,24 @@
+# Yuklab olingan fayllar va loglar
+tmp/
+logs/
+
+# Kompilyatsiya qilingan binar fayllar
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+bin/
+
+# IDE va tizim fayllari
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Muhit o'zgaruvchilari (keyinchalik Gin loyihalarda kerak bo'ladi)
+.env
+.env.*
+!.env.example
